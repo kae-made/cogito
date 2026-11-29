@@ -1,7 +1,7 @@
 # yaml-language-server: $schema: ../schema/cim.schema.yaml
 # OepnEL Device Driver Specification
-# version: 2.10.2
-# date: 2026-10-27
+# version: 3.0.0
+# date: 2026-11-28
 domains:
   # OpenEL Device Driver Specification definition
   "OpenEL:SPC":
@@ -142,22 +142,16 @@ domains:
             nullable: true
           DefinedVendorID:
             type: REFERENCE
-      OE_CF:
-        name: "Configuration"
-        number: 10
+      OE_CFS:
+        name: "Configuration Specification"
+        number: 9
         properties:
-          ConfigurationID: # "ConfID" is name on CIM.
-            type: UNIQUE_ID
-            identity: [1, 2]
+          ConfigurationID: 
+            type: REFERENCE
+            identity: [1]
           DeviceItemID:
             type: REFERENCE
-            identity: [2]
-          Name:
-            type: STRING
-            identity: [2]
-          Description:
-            type: STRING
-            nullable: true
+            identity: [1]
       OE_DIS:
         name: "Device Item Specification"
         number: 11
@@ -170,9 +164,6 @@ domains:
           Direction:
             type: DataDirection
             mathematical: true
-          Description:
-            type: STRING
-            nullable: true
       OE_ISIS:
         name: "Internal State Item Specification" # "Internal State IS" is name on CIM.
         number: 12
@@ -187,9 +178,6 @@ domains:
         number: 13
         properties:
           ItemID:
-            type: REFERENCE
-            identity: [1]
-          ConfigurationID: # "ConfID" is name on CIM.
             type: REFERENCE
             identity: [1]
       OE_EIS:
@@ -714,29 +702,22 @@ domains:
         referencing:
           - DeviceKindID: DeviceKindID
       R9:
-        kind: binary
-        referent:
+        kind: "binary-associative"
+        one:
           cclass: OE_DIS
-          multiplicity: "1"
+          multiplicity: "M"
           phrase: "configure"
-        participant:
-          cclass: OE_CF
+        other:
+          cclass: OE_CIS
           multiplicity: "MC"
           phrase: "is target of"
+        associative:
+          cclass: CFS
         referencing:
-          - ItemID: DeviceItemID
-      R10:
-        kind: binary
-        referent:
-          cclass: OE_CF
-          multiplicity: "1"
-          phrase: "is detail of"
-        participant:
-          cclass: OE_CIS
-          multiplicity: "M"
-          phrase: "is defined by"
-        referencing:
-          - ConfigurationID: ConfigurationID
+          one:
+            - ItemID: DeviceItemID
+          other:
+            - ItemID: ConfigurationItemID
       R11:
         kind: is-a
         referent:
@@ -764,7 +745,7 @@ domains:
           phrase: "is the detail of"
         participant:
           cclass: OE_PS
-          multiplicity: "M"
+          multiplicity: "MC"
           phrase: "is accompanied by"
         referencing:
           - ItemID: ItemID

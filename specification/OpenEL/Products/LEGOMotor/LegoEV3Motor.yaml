@@ -1,0 +1,201 @@
+# yaml-language-server: $schema: ./SpecificationSchema.yaml
+# OepnEL Device Driver Sample Specification
+# Under Construction for discussion. Not finalized yet.
+fos:
+  fosId: "9f01b85b-afd7-4d76-a4cd-bc730795c718"
+  domain: "OpenEL Device Driver Specification"
+  date: "2026-11-28"
+  # Case 1 Sample
+  instances:
+    # Motor Type Data Type definition
+    - instance: "bd6e9143-1c5a-4808-826b-08213030945e"
+      properties:
+        cclass: OE_DT
+        DataTypeID: "bd6e9143-1c5a-4808-826b-08213030945e"
+    - instance: "d0f3fb6a-3bb3-4729-aca8-7c80c7872c4d"
+      properties:
+        cclass: OE_SDT
+        DataTypeID: "bd6e9143-1c5a-4808-826b-08213030945e"
+        DefinedVendorID: "0x00020001"
+        Name: "Motor Type"
+    - instance: "334eb18a-4c24-4cd2-b3ab-424f460ccae9"
+      properties:
+        cclass: OE_EDT
+        DataTypeID: "bd6e9143-1c5a-4808-826b-08213030945e"
+    - instance: "46a56032-aba0-499c-b956-2b5c032c991e"
+      properties:
+        cclass: OE_EDTI
+        DataTypeID: "bd6e9143-1c5a-4808-826b-08213030945e"
+        Name: "LARGE"
+        Description: NULL
+    - instance: "061d25ff-bb9e-48c5-8303-600aad8ab850"
+      properties:
+        cclass: OE_EDTI
+        DataTypeID: "bd6e9143-1c5a-4808-826b-08213030945e"
+        Name: "MEDIUM"
+        Description: NULL
+    # Motor Configuration Specification
+    - instance: "132cbb8e-dd34-4934-8b25-3f144debfa16"
+      properties:
+        cclass: OE_ITS
+        ItemID: "132cbb8e-dd34-4934-8b25-3f144debfa16"
+        Name: "Motor Configuration"
+        Description: "Configuration for LEGO Motor"
+        DefinedVendorID: "0x00020001"
+    - instance: "ba48f82f-4bc2-4909-9392-5c449406f138"
+      properties:
+        cclass: OE_CIS
+        ItemID: "132cbb8e-dd34-4934-8b25-3f144debfa16"
+    - instance: "4638fec9-cb68-47bf-b6c7-77425b457f28"
+      properties:
+        cclass: OE_PS
+        ItemID: "132cbb8e-dd34-4934-8b25-3f144debfa16"
+        Name: "Motor Type"
+        Description: "Type of Motor"
+        DataType: "bd6e9143-1c5a-4808-826b-08213030945e"
+    # Motor Drive with Power Level Specification
+    - instance: "4cacd128-ac2c-44d3-bb07-ff180d4311b0"
+      properties:
+        cclass: OE_ITS
+        ItemID: "4cacd128-ac2c-44d3-bb07-ff180d4311b0"
+        Name: "Drive"
+        Description: "Drive for Motor"
+        DefinedVendorID: "0x00020001"
+    - instance: "86b004b9-b929-45de-b5c4-2cdaf7494952"
+      properties:
+        cclass: OE_DIS
+        ItemID: "4cacd128-ac2c-44d3-bb07-ff180d4311b0"
+        DeviceKindID: "0x00000001"
+        Description: "Drive for Motor with Power Level"
+    - instance: "ffdc1f42-33f2-4cf5-bdae-0e13602b4bdd"
+      properties:
+        cclass: OE_DIIS
+        ItemID: "4cacd128-ac2c-44d3-bb07-ff180d4311b0"
+    - instance: "ff91bf78-81c5-4712-b972-60aa99381495"
+      properties:
+        cclass: OE_PS
+        ItemID: "4cacd128-ac2c-44d3-bb07-ff180d4311b0"
+        Name: "Power Level"
+        Description: "Power Level for Motor Drive [-100, 100]"
+        DataTypeID: "8aa01859-2bcb-4000-83b0-772527e9ff74" # Integer
+    # Motor Stop Specification
+    - instance: "b5c4f0ca-b2ab-4502-a8c1-70cf37c57090"
+      properties:
+        cclass: OE_ITS
+        ItemID: "b5c4f0ca-b2ab-4502-a8c1-70cf37c57090"
+        Name: "Stop"
+        Description: "Stop for Motor"
+        DefinedVendorID: "0x00020001"
+    - instance: "4893aa7d-8586-4d69-986d-740368d53cb4"
+      properties:
+        cclass: OE_DIS
+        ItemID: "b5c4f0ca-b2ab-4502-a8c1-70cf37c57090"
+        DeviceKindID: "0x00000001"
+    - instance: "b7fbe3eb-aa81-4714-8d49-d190bb2121fd"
+      properties:
+        cclass: OE_DIIS
+        ItemID: "b5c4f0ca-b2ab-4502-a8c1-70cf37c57090"
+    - instance: "643a02b3-2619-4867-a5b2-e19e51685913"
+      properties:
+        cclass: OE_PS
+        ItemID: "b5c4f0ca-b2ab-4502-a8c1-70cf37c57090"
+        Name: "Request till Stop"
+        Description: "Request time till Stop Mode for Motor. unit is milliseconds"
+        DataTypeID: "8aa01859-2bcb-4000-83b0-772527e9ff74" # Integer
+    # Motor Rotate to request Angle Specification
+    - instance: "723a63db-85d7-4905-b2b7-1a134091eb5e"
+      properties:
+        cclass: OE_ITS
+        ItemID: "723a63db-85d7-4905-b2b7-1a134091eb5e"
+        Name: "Rotate to Angle"
+        Description: "Rotate to request Angle for Motor"
+        DefinedVendorID: "0x00020001"
+    - instance: "3f762e0a-c1f1-4c80-ab28-6fef954c5359"
+      properties:
+        cclass: OE_DIS
+        ItemID: "723a63db-85d7-4905-b2b7-1a134091eb5e"
+        DeviceKindID: "0x00000001"
+    - instance: "ebc9b5b5-4fb3-4b4d-acac-b3e09b9934ea"
+      properties:
+        cclass: OE_DIIS
+        ItemID: "723a63db-85d7-4905-b2b7-1a134091eb5e"
+    - instance: "7bc37cba-5671-4270-89cc-ac46888854d5"
+      properties:
+        cclass: OE_PS
+        ItemID: "723a63db-85d7-4905-b2b7-1a134091eb5e"
+        Name: "Request Angle"
+        Description: "Request Angle for Motor. unit is degree. [-360, 360]"
+        DataTypeID: "8aa01859-2bcb-4000-83b0-772527e9ff74" # Integer
+    # Reset angle Specification
+    - instance: "0e9074ff-cdba-46eb-859d-cf23dee70566"
+      properties:
+        cclass: OE_ITS
+        ItemID: "0e9074ff-cdba-46eb-859d-cf23dee70566"
+        Name: "Reset Angle"
+        Description: "Reset Angle for Motor"
+        DefinedVendorID: "0x00020001"
+    - instance: "8bfa2fc4-d40c-4c1b-ac19-ba4c466db494"
+      properties:
+        cclass: OE_DIS
+        ItemID: "0e9074ff-cdba-46eb-859d-cf23dee70566"
+        DeviceKindID: "0x00000001"
+    - instance: "f1e3c0d5-2b8a-4f6e-9c7b-1e2f3d4a5b6c"
+      properties:
+        cclass: OE_DIIS
+        ItemID: "0e9074ff-cdba-46eb-859d-cf23dee70566"
+    # Configuration for Device Item Specification
+    - instance: "74d40e5e-3593-4e64-ba19-967651a6f4c9"
+      properties:
+        cclass: OE_CIS
+        DeviceItemID: "4cacd128-ac2c-44d3-bb07-ff180d4311b0"
+        ConfiigurationItemID: "132cbb8e-dd34-4934-8b25-3f144debfa16"
+    - instance: "2ca43685-2628-4d01-b328-c684596bbe88"
+      properties:
+        cclass: OE_CIS
+        DeviceItemID: "b5c4f0ca-b2ab-4502-a8c1-70cf37c57090"
+        ConfiigurationItemID: "132cbb8e-dd34-4934-8b25-3f144debfa16"
+    - instance: "955f3f8e-6b83-4c0c-ba68-db4a1f86a616"
+      properties:
+        cclass: OE_CIS
+        DeviceItemID: "723a63db-85d7-4905-b2b7-1a134091eb5e"
+        ConfiigurationItemID: "132cbb8e-dd34-4934-8b25-3f144debfa16"
+    # Define Lego Motor Device Driver Specification
+    - instance: "2634bd0c-c475-440a-bccd-5c944355f30a"
+      properties:
+        cclass: OE_DDS
+        DDSpecID: "2634bd0c-c475-440a-bccd-5c944355f30a"
+        DefinedVendorID: "0x00020001"
+        SpecificationName: "LEGO Motor Device Driver Specification"
+        Description: "Device Driver Specification for LEGO Motor"
+    # use drive with power level
+    - instance: "08f6fc61-4d50-4333-8584-1b1b022911ab"
+      properties:
+        cclass: OE_ITDDS
+        ItemID: "4cacd128-ac2c-44d3-bb07-ff180d4311b0"
+        DDSpecID: "2634bd0c-c475-440a-bccd-5c944355f30a"
+    # use stop
+    - instance: "57678a45-9abf-4e0f-a320-dc4e9a726b6c"
+      properties:
+        cclass: OE_ITDDS
+        ItemID: "b5c4f0ca-b2ab-4502-a8c1-70cf37c57090"
+        DDSpecID: "2634bd0c-c475-440a-bccd-5c944355f30a"
+    # use rotate to angle
+    - instance: "707eb173-29c4-467a-af07-df49e77f9f29"
+      properties:
+        cclass: OE_ITDDS
+        ItemID: "723a63db-85d7-4905-b2b7-1a134091eb5e"
+        DDSpecID: "2634bd0c-c475-440a-bccd-5c944355f30a"
+    # use reset angle
+    - instance: "ffb4e934-37a2-4cc0-9dfe-bbf372219633"
+      properties:
+        cclass: OE_ITDDS
+        ItemID: "0e9074ff-cdba-46eb-859d-cf23dee70566"
+        DDSpecID: "2634bd0c-c475-440a-bccd-5c944355f30a"
+    # Define product mapping via Device Kind
+    - instance: "e1925e80-29ae-411f-b226-ec37caec5327"
+      properties:
+        cclass: OE_DKIPD
+        ProductID: "0x00010001"
+        VendorID: "0x00000009" # LEGO
+        DeviceKindID: "0x00000001"
+        DDSpecID: "2634bd0c-c475-440a-bccd-5c944355f30a"

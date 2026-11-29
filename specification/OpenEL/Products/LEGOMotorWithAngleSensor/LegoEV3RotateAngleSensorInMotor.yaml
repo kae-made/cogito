@@ -1,0 +1,58 @@
+# yaml-language-server: $schema: ./SpecificationSchema.yaml
+# OepnEL Device Driver Sample Specification
+# Under Construction for discussion. Not finalized yet.
+fos:
+  fosId: "9f01b85b-afd7-4d76-a4cd-bc730795c718"
+  domain: "OpenEL Device Driver Specification"
+  date: "2026-11-29"
+  # Case 2 Sample
+  instances:
+    # Rotate Angle Sensor Specification
+    - instance: "dd1fc35a-0354-4426-bda1-2aebaf71886f"
+      properties:
+        cclass: OE_IDS
+        ItemID: "dd1fc35a-0354-4426-bda1-2aebaf71886f"
+        Name: "Rotate Angle Sensor"
+        Description: "Sensor for measuring rotation angle"
+        DefinedVendorID: "0x00020002"
+    - instance: "706ee02b-b355-4304-b77d-50b4c6edf3e8"
+      properties:
+        cclass: OE_DIS
+        ItemID: "dd1fc35a-0354-4426-bda1-2aebaf71886f"
+        DeviceKindID: "0x0000000E"
+        Description: "Rotate Angle Sensor of motor axis"
+    - instance: "21fbc7bc-31a8-4678-82b3-7ef6a70dae49"
+      properties:
+        cclass: OE_DOIS
+        ItemID: "dd1fc35a-0354-4426-bda1-2aebaf71886f"
+    - instance: "a562ad38-21ae-4a92-a432-3ededdd74e6a"
+      properties:
+        cclass: OE_PS
+        ItemID: "dd1fc35a-0354-4426-bda1-2aebaf71886f"
+        Name: "Angle"
+        Description: "Rotation angle of the motor axis"
+        DataTypeID: "8aa01859-2bcb-4000-83b0-772527e9ff74" # Integer
+    # LEGO Motor with Rotate Angle Sensor Device Driver Specification
+    - instance: "d8e182be-ab5f-4c3b-b1ed-7f54bae18bf9"
+      properties:
+        cclass: OE_DDS
+        DDSpecID: "d8e182be-ab5f-4c3b-b1ed-7f54bae18bf9"
+        DefinedVendorID: "0x00020002"
+        SpecificationName: "LEGO Motor Drive Specification"
+        Description: "Part of Motor Drive for LEGO Motor with Rotate Angle Sensor"
+    # Map to Product
+    # Use LEGO Motor Driver Specification
+    - instance: "07e97be9-4d7c-479b-b3ca-e71901069eb8"
+      properties:
+        cclass: OE_DKIPD
+        ProductID: "0x00010001"
+        VendorID: "0x00000009" # LEGO
+        DeviceKindID: "0x00000001"
+        DDSpecID: "2634bd0c-c475-440a-bccd-5c944355f30a"
+    - instance: "06aaf308-eefb-485a-b17b-e20d32ae8081"
+      properties:
+        cclass: OE_DKIPD
+        ProductID: "0x00010001"
+        VendorID: "0x00000009" # LEGO
+        DeviceKindID: "0x0000000E"
+        DDSpecID: "c1d2e3f4-5a6b-7c8d-9e0f-1a2b3c4d5e6f"

@@ -18,6 +18,30 @@ fos:
         VendorID: "0x00001000"
         ShortName: "KEX"
         Description: NULL
+    - instance: "5f5f27d2-4208-4222-af8b-69cdfc8b48d5"
+      properties:
+        cclass: OE_ORG
+        name: "Tester1 for Specification Validation"
+        ShortName: "V1"
+        Description: NULL
+    - instance: "38c098cb-4a77-48e4-9193-5498c46e4d61"
+      properties:
+        cclass: OE_V
+        VendorID: "0x00001001"
+        ShortName: "V1"
+        Description: NULL
+    - instancce: "fa2e0c86-6b3a-4e52-9426-da456c3320eb"
+      properties:
+        cclass: OE_ORG
+        name: "Tester2 for Specification Validation"
+        ShortName: "V2"
+        Description: NULL
+    - instance: "af9f5a08-5247-4ea1-bdf4-a6ddc0fee10a"
+      properties:
+        cclass: OE_V
+        VendorID: "0x00001002"
+        ShortName: "V2"
+        Description: NULL
     - instance: "8fd805fd-6962-4571-9872-9431c47ad6df"
       properties:
         cclass: OE_DK
@@ -40,31 +64,30 @@ fos:
     - instance: "313d8b7d-5146-4c0f-b762-e37cb77a7640"
       properties:
         cclass: OE_PD
-        ProductID: "0x00001001"
-        ProductName: "EV3 Motor"
-        Description: "Device Driver for 3 ports EV3 Motor"
+        ProductID: "0x00010001"
+        ProductName: "LEGO Motor"
+        Description: "LEGO Motor"
         VendorID: "0x00000009" # LEGO
     - instance: "27653f28-e0be-47ee-91a6-a5f34407ec0c"
       properties:
         cclass: OE_TPD
-        ProductID: "0x00001001"
+        ProductID: "0x00010001"
         VendorID: "0x00000009" # LEGO
-    - instance: "a12fc368-f2f1-4b28-a109-4d83187356b7"
-      properties:
+    - instance: "0fafc375-ce92-426e-a1c0-e8754bc4c47d"
+      proeperties:
         cclass: OE_PD
-        ProductID: "0x00001002"
-        ProductName: "EV3 Rotate Angle Sensor"
-        Description: "Device Driver for EV3 Rotate Angle Sensor builtin Motor"
+        ProductID: "0x00020001"
+        ProductName: "LEGO Motor in EV3"
+        Description: "LEGO Motor in EV3"
         VendorID: "0x00000009" # LEGO
-    - instance: "13fce683-cb1d-4bc5-ab5f-0063e3304ccf"
+    - instance: "c93f1309-7420-4b56-a27f-b054f6c37338"
       properties:
-        cclass: OE_CPD
-        ProductID: "0x00001002"
+        cclass: OE_TPD
+        ProductID: "0x00020001"
         VendorID: "0x00000009" # LEGO
-        Parent_ProductID: "0x00001001"
-    - instance: "1213af98-883c-4fef-89e0-dd89fd7b4281"
+    - instance: "1a27039e-37bd-4750-ba63-2ef8f69463d5"
       properties:
         cclass: OE_AIPD
-        Parent_ProductID: "0x00001001"
+        Parent_ProductID: "0x00000001"
         VendorID: "0x00000009" # LEGO
-        Child_ProductID: "0x00001002"
+        Child_ProductID: "0x00020001 "
