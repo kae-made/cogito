@@ -3,14 +3,14 @@
 # Under Construction for discussion. Not finalized yet.
 fos:
   fosId: "9f01b85b-afd7-4d76-a4cd-bc730795c718"
-  domain: "OpenEL Device Driver Specification"
-  date: "2026-11-29"
+  domain: "OpenEL:SPC"
+  date: "2026-11-30"
   # Case 2 Sample
   instances:
     # Rotate Angle Sensor Specification
     - instance: "dd1fc35a-0354-4426-bda1-2aebaf71886f"
       properties:
-        cclass: OE_IDS
+        cclass: OE_ITS
         ItemID: "dd1fc35a-0354-4426-bda1-2aebaf71886f"
         Name: "Rotate Angle Sensor"
         Description: "Sensor for measuring rotation angle"
@@ -20,7 +20,6 @@ fos:
         cclass: OE_DIS
         ItemID: "dd1fc35a-0354-4426-bda1-2aebaf71886f"
         DeviceKindID: "0x0000000E"
-        Description: "Rotate Angle Sensor of motor axis"
     - instance: "21fbc7bc-31a8-4678-82b3-7ef6a70dae49"
       properties:
         cclass: OE_DOIS
@@ -32,12 +31,44 @@ fos:
         Name: "Angle"
         Description: "Rotation angle of the motor axis"
         DataTypeID: "8aa01859-2bcb-4000-83b0-772527e9ff74" # Integer
-    # LEGO Motor with Rotate Angle Sensor Device Driver Specification
+    # Define Motor Device Driver Specification - reuse
+    - instance: "b15eba9c-fadc-471a-8699-7df5b489435b"
+      properties:
+        cclass: OE_DDS
+        DDSpecID: "b15eba9c-fadc-471a-8699-7df5b489435b"
+        DefinedVendorID: "0x00020002"
+        SpecificationName: "LEGO Motor Device Driver Specification"
+        Description: "Device Driver Specification for LEGO Motor"
+    # use drive with power level
+    - instance: "08f6fc61-4d50-4333-8584-1b1b022911ab"
+      properties:
+        cclass: OE_ITDDS
+        ItemID: "4cacd128-ac2c-44d3-bb07-ff180d4311b0"
+        DDSpecID: "b15eba9c-fadc-471a-8699-7df5b489435b"
+    # use stop
+    - instance: "57678a45-9abf-4e0f-a320-dc4e9a726b6c"
+      properties:
+        cclass: OE_ITDDS
+        ItemID: "b5c4f0ca-b2ab-4502-a8c1-70cf37c57090"
+        DDSpecID: "b15eba9c-fadc-471a-8699-7df5b489435b"
+    # use rotate to angle
+    - instance: "707eb173-29c4-467a-af07-df49e77f9f29"
+      properties:
+        cclass: OE_ITDDS
+        ItemID: "723a63db-85d7-4905-b2b7-1a134091eb5e"
+        DDSpecID: "b15eba9c-fadc-471a-8699-7df5b489435b"
+    # use reset angle
+    - instance: "ffb4e934-37a2-4cc0-9dfe-bbf372219633"
+      properties:
+        cclass: OE_ITDDS
+        ItemID: "0e9074ff-cdba-46eb-859d-cf23dee70566"
+        DDSpecID: "b15eba9c-fadc-471a-8699-7df5b489435b"
+    # Angle Sensor Device Driver Specification
     - instance: "d8e182be-ab5f-4c3b-b1ed-7f54bae18bf9"
       properties:
         cclass: OE_DDS
         DDSpecID: "d8e182be-ab5f-4c3b-b1ed-7f54bae18bf9"
-        DefinedVendorID: "0x00020002"
+        DefinedVendorID: "0x00020003"
         SpecificationName: "LEGO Motor Drive Specification"
         Description: "Part of Motor Drive for LEGO Motor with Rotate Angle Sensor"
     # Map to Product
@@ -45,14 +76,14 @@ fos:
     - instance: "07e97be9-4d7c-479b-b3ca-e71901069eb8"
       properties:
         cclass: OE_DKIPD
-        ProductID: "0x00010001"
+        ProductID: "0x00020002"
         VendorID: "0x00000009" # LEGO
         DeviceKindID: "0x00000001"
-        DDSpecID: "2634bd0c-c475-440a-bccd-5c944355f30a"
+        DDSpecID: "b15eba9c-fadc-471a-8699-7df5b489435b"
     - instance: "06aaf308-eefb-485a-b17b-e20d32ae8081"
       properties:
         cclass: OE_DKIPD
-        ProductID: "0x00010001"
+        ProductID: "0x00020003"
         VendorID: "0x00000009" # LEGO
         DeviceKindID: "0x0000000E"
         DDSpecID: "c1d2e3f4-5a6b-7c8d-9e0f-1a2b3c4d5e6f"
