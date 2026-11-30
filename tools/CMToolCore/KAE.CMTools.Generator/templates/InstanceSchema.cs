@@ -47,7 +47,7 @@ namespace KAE.CMTools.Generator.templates
             
             #line default
             #line hidden
-            this.Write("\r\n$schema: \"https://json-schema.org/draft/2020-12/schema\"\r\n$title: \"");
+            this.Write("\r\n$schema: \"https://json-schema.org/draft/2020-12/schema\"\r\ntitle: \"");
             
             #line 18 "C:\Users\kae-m\source\repos\CMToolCore\KAE.CMTools.Generator\templates\InstanceSchema.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(this.domain.Name));

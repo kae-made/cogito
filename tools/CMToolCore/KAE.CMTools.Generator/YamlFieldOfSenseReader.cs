@@ -327,8 +327,6 @@ namespace KAE.CMTools.Generator
                         }
                         else
                         {
-                            logger.LogWarning($"No instance of one side for {assocInstId}");
-                            break;
                         }
                     }
                 }
