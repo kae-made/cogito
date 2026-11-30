@@ -331,7 +331,8 @@ namespace KAE.CMTools.Generator
                     }
                 }
             }
-            if (relationship.AssocOnOtherEdge.Multiplicity == Relationship.Multipricity.JustOne || relationship.AssocOnOtherEdge.Multiplicity == Relationship.Multipricity.MoreThanOne)
+            if ((relationship.AssocOnOtherEdge.Multiplicity == Relationship.Multipricity.JustOne || relationship.AssocOnOtherEdge.Multiplicity == Relationship.Multipricity.MoreThanOne)
+                && (relationship.AssocOnOneEdge.Multiplicity == Relationship.Multipricity.JustOne || relationship.AssocOnOneEdge.Multiplicity == Relationship.Multipricity.MoreThanOne))
             {
                 if (currentFoS.Instances.ContainsKey(relationship.OneEdge.EdgeInstance.KeyLetter))
                 {
@@ -376,7 +377,8 @@ namespace KAE.CMTools.Generator
                     }
                 }
             }
-            if (relationship.AssocOnOneEdge.Multiplicity == Relationship.Multipricity.JustOne || relationship.AssocOnOneEdge.Multiplicity == Relationship.Multipricity.MoreThanOne)
+            if ((relationship.AssocOnOneEdge.Multiplicity == Relationship.Multipricity.JustOne || relationship.AssocOnOneEdge.Multiplicity == Relationship.Multipricity.MoreThanOne)
+                && (relationship.AssocOnOtherEdge.Multiplicity == Relationship.Multipricity.JustOne || relationship.AssocOnOtherEdge.Multiplicity == Relationship.Multipricity.MoreThanOne))
             {
                 if (currentFoS.Instances.ContainsKey(relationship.OtherEdge.EdgeInstance.KeyLetter))
                 {
