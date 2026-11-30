@@ -3,8 +3,8 @@
 # Under Construction for discussion. Not finalized yet.
 fos:
   fosId: "9f01b85b-afd7-4d76-a4cd-bc730795c718"
-  domain: "OpenEL Device Driver Specification"
-  date: "2026-11-28"
+  domain: "OpenEL:SPC"
+  date: "2026-11-30"
   # Case 1 Sample
   instances:
     # Motor Type Data Type definition
@@ -12,6 +12,7 @@ fos:
       properties:
         cclass: OE_DT
         DataTypeID: "bd6e9143-1c5a-4808-826b-08213030945e"
+        Description: "Motor Type for LEGO Motor"
     - instance: "d0f3fb6a-3bb3-4729-aca8-7c80c7872c4d"
       properties:
         cclass: OE_SDT
@@ -52,7 +53,7 @@ fos:
         ItemID: "132cbb8e-dd34-4934-8b25-3f144debfa16"
         Name: "Motor Type"
         Description: "Type of Motor"
-        DataType: "bd6e9143-1c5a-4808-826b-08213030945e"
+        DataTypeID: "bd6e9143-1c5a-4808-826b-08213030945e"
     # Motor Drive with Power Level Specification
     - instance: "4cacd128-ac2c-44d3-bb07-ff180d4311b0"
       properties:
@@ -66,7 +67,6 @@ fos:
         cclass: OE_DIS
         ItemID: "4cacd128-ac2c-44d3-bb07-ff180d4311b0"
         DeviceKindID: "0x00000001"
-        Description: "Drive for Motor with Power Level"
     - instance: "ffdc1f42-33f2-4cf5-bdae-0e13602b4bdd"
       properties:
         cclass: OE_DIIS
@@ -146,19 +146,19 @@ fos:
     # Configuration for Device Item Specification
     - instance: "74d40e5e-3593-4e64-ba19-967651a6f4c9"
       properties:
-        cclass: OE_CIS
+        cclass: OE_CFS
         DeviceItemID: "4cacd128-ac2c-44d3-bb07-ff180d4311b0"
-        ConfiigurationItemID: "132cbb8e-dd34-4934-8b25-3f144debfa16"
+        ConfigurationItemID: "132cbb8e-dd34-4934-8b25-3f144debfa16"
     - instance: "2ca43685-2628-4d01-b328-c684596bbe88"
       properties:
-        cclass: OE_CIS
+        cclass: OE_CFS
         DeviceItemID: "b5c4f0ca-b2ab-4502-a8c1-70cf37c57090"
-        ConfiigurationItemID: "132cbb8e-dd34-4934-8b25-3f144debfa16"
+        ConfigurationItemID: "132cbb8e-dd34-4934-8b25-3f144debfa16"
     - instance: "955f3f8e-6b83-4c0c-ba68-db4a1f86a616"
       properties:
-        cclass: OE_CIS
+        cclass: OE_CFS
         DeviceItemID: "723a63db-85d7-4905-b2b7-1a134091eb5e"
-        ConfiigurationItemID: "132cbb8e-dd34-4934-8b25-3f144debfa16"
+        ConfigurationItemID: "132cbb8e-dd34-4934-8b25-3f144debfa16"
     # Define Lego Motor Device Driver Specification
     - instance: "2634bd0c-c475-440a-bccd-5c944355f30a"
       properties:
