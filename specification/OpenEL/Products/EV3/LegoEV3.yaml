@@ -3,22 +3,22 @@
 # Under Construction for discussion. Not finalized yet.
 fos:
   fosId: "9f01b85b-afd7-4d76-a4cd-bc730795c718"
-  domain: "OpenEL Device Driver Specification"
-  date: "2026-11-29"
+  domain: "OpenEL:SPC"
+  date: "2026-11-30"
   # Case 3 Sample
   instances:
     # LEGO Motor Port A
     - instance: "717171d7-97d2-475f-bbe1-390e6d5a5be8"
       properties:
         cclass: OE_DKIPD
-        ProductID: "0x00020001" # LEGO Motor Port A
+        ProductID: "0x00030001" # LEGO Motor Port A
         VendorID: "0x00000009" # LEGO
         DeviceKindID: "0x00000001" # Motor only
         DDSpecID: "634bd0c-c475-440a-bccd-5c944355f30a"
-    - instance: "d3837a91-7ddb-48b3-8b73-5eb294ca213f
+    - instance: "d3837a91-7ddb-48b3-8b73-5eb294ca213f"
       properties:
         cclass: OE_DKIPD
-        ProductID: "0x00020001" # LEGO Motor Port A
+        ProductID: "0x00030001" # LEGO Motor Port A
         VendorID: "0x00000009" # LEGO
         DeviceKindID: "0x0000000E" # Rotate Angle Sensor
         DDSpecID: "c1d2e3f4-5a6b-7c8d-9e0f-1a2b3c4d5e6f"
@@ -26,14 +26,14 @@ fos:
     - instance: "d09bb7b8-c627-42df-bfd3-0cb700f5f58d"
       properties:
         cclass: OE_DKIPD
-        ProductID: "0x00020002" # LEGO Motor Port B
+        ProductID: "0x00030002" # LEGO Motor Port B
         VendorID: "0x00000009" # LEGO
         DeviceKindID: "0x00000001" # Motor only
         DDSpecID: "634bd0c-c475-440a-bccd-5c944355f30a"
     - instance: "bbb6614d-f28b-4bcc-96e8-cdcd45266255"
       properties:
         cclass: OE_DKIPD
-        ProductID: "0x00020002" # LEGO Motor Port B
+        ProductID: "0x00030002" # LEGO Motor Port B
         VendorID: "0x00000009" # LEGO
         DeviceKindID: "0x0000000E" # Rotate Angle Sensor
         DDSpecID: "c1d2e3f4-5a6b-7c8d-9e0f-1a2b3c4d5e6f"
@@ -41,14 +41,14 @@ fos:
     - instance: "c846739a-eb8e-4aa3-bad0-09b93a33d3c2"
       properties:
         cclass: OE_DKIPD
-        ProductID: "0x00020003" # LEGO Motor Port C
+        ProductID: "0x00030003" # LEGO Motor Port C
         VendorID: "0x00000009" # LEGO
         DeviceKindID: "0x00000001" # Motor only
         DDSpecID: "634bd0c-c475-440a-bccd-5c944355f30a"
-    - instance: "af9bce98-59f8-4d31-bc2e-f16dfba85de0
+    - instance: "af9bce98-59f8-4d31-bc2e-f16dfba85de0"
       properties:
         cclass: OE_DKIPD
-        ProductID: "0x00020003" # LEGO Motor Port C
+        ProductID: "0x00030003" # LEGO Motor Port C
         VendorID: "0x00000009" # LEGO
         DeviceKindID: "0x0000000E" # Rotate Angle Sensor
         DDSpecID: "c1d2e3f4-5a6b-7c8d-9e0f-1a2b3c4d5e6f"
