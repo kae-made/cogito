@@ -1,7 +1,8 @@
 # yaml-language-server: $schema: ../schema/cim.schema.yaml
 # OepnEL Device Driver Specification
-# version: 3.0.0
-# date: 2026-11-28
+specification:
+  date: 2026-11-28
+  version: 3.0.0
 domains:
   # OpenEL Device Driver Specification definition
   "OpenEL:SPC":
@@ -146,7 +147,7 @@ domains:
         name: "Configuration Specification"
         number: 9
         properties:
-          ConfigurationID: 
+          ConfigurationItemID: 
             type: REFERENCE
             identity: [1]
           DeviceItemID:
@@ -712,7 +713,7 @@ domains:
           multiplicity: "MC"
           phrase: "is target of"
         associative:
-          cclass: CFS
+          cclass: OE_CFS
         referencing:
           one:
             - ItemID: DeviceItemID

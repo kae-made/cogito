@@ -1,11 +1,14 @@
+# date 2026/11/30
+# version 0.2.0
 $schema: "https://json-schema.org/draft/2020-12/schema"
 title: Conceptual Information Model (CIM) Schema
 description: A schema for defining a Conceptual Information Model (CIM) in a structured format
+
 type: object
 
 anyOf:
-  - required: ["domains"]
-  - required: ["bridges"]
+  - required: ["specification", "domains"]
+  - required: ["specification", "bridges"]
 
 $defs:
   # property type definition
@@ -373,6 +376,16 @@ $defs:
 
 # main CIM structure definition
 properties:
+  specification:
+    type: object
+    required: ["date", "version"]
+    properties:
+      date:
+        type: string
+        format: date
+      version:
+        type: string
+        pattern: '^\d+\.\d+\.\d+$'
   domains:
     type: object
     propertyNames:

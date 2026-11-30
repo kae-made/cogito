@@ -1,6 +1,8 @@
 # yaml-language-server: $schema: ../schema/cim.schema.yaml
 # comceptual modeling metamodel definition
-
+ｓpecification:
+  date: 2026-09-26
+  version: 0.1.0
 domains:
   CM:
     name: "metamodel of conceptual model"

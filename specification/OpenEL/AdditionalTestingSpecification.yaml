@@ -21,7 +21,7 @@ fos:
     - instance: "5f5f27d2-4208-4222-af8b-69cdfc8b48d5"
       properties:
         cclass: OE_ORG
-        name: "Tester1 for Specification Validation"
+        Name: "Tester1 for Specification Validation"
         ShortName: "V1"
         Description: NULL
     - instance: "38c098cb-4a77-48e4-9193-5498c46e4d61"
@@ -30,10 +30,10 @@ fos:
         VendorID: "0x00001001"
         ShortName: "V1"
         Description: NULL
-    - instancce: "fa2e0c86-6b3a-4e52-9426-da456c3320eb"
+    - instance: "fa2e0c86-6b3a-4e52-9426-da456c3320eb"
       properties:
         cclass: OE_ORG
-        name: "Tester2 for Specification Validation"
+        Name: "Tester2 for Specification Validation"
         ShortName: "V2"
         Description: NULL
     - instance: "af9f5a08-5247-4ea1-bdf4-a6ddc0fee10a"
@@ -61,6 +61,7 @@ fos:
         cclass: OE_TPD
         ProductID: "0x00001000"
         VendorID: "0x0000000E"
+    # LEGO Motor Product Definition for Case 1,2
     - instance: "313d8b7d-5146-4c0f-b762-e37cb77a7640"
       properties:
         cclass: OE_PD
@@ -73,21 +74,63 @@ fos:
         cclass: OE_TPD
         ProductID: "0x00010001"
         VendorID: "0x00000009" # LEGO
+    # LEGO Motor connected to EV3 via Port A Product Definition for Case 3
     - instance: "0fafc375-ce92-426e-a1c0-e8754bc4c47d"
-      proeperties:
+      properties:
         cclass: OE_PD
         ProductID: "0x00020001"
-        ProductName: "LEGO Motor in EV3"
-        Description: "LEGO Motor in EV3"
+        ProductName: "LEGO Motor Port A"
+        Description: "LEGO Motor connected to EV3 via Port A"
         VendorID: "0x00000009" # LEGO
     - instance: "c93f1309-7420-4b56-a27f-b054f6c37338"
       properties:
-        cclass: OE_TPD
+        cclass: OE_CPD
         ProductID: "0x00020001"
         VendorID: "0x00000009" # LEGO
+        Parent_ProductID: "0x00000001"
     - instance: "1a27039e-37bd-4750-ba63-2ef8f69463d5"
       properties:
         cclass: OE_AIPD
         Parent_ProductID: "0x00000001"
         VendorID: "0x00000009" # LEGO
-        Child_ProductID: "0x00020001 "
+        Child_ProductID: "0x00020001"
+    # LEGO Motor connected to EV3 via Port B Product Definition for Case 3
+    - instance: "c6652297-9962-47db-84d6-98892091de27"
+      properties:
+        cclass: OE_PD
+        ProductID: "0x00020002"
+        ProductName: "LEGO Motor Port B"
+        Description: "LEGO Motor connected to EV3 via Port B"
+        VendorID: "0x00000009" # LEGO
+    - instance: "c24d45e7-46ec-4f21-8c3d-f822548bc828"
+      properties:
+        cclass: OE_CPD
+        ProductID: "0x00020002"
+        VendorID: "0x00000009" # LEGO
+        Parent_ProductID: "0x00000001"
+    - instance: "01262068-d9ae-48d9-8f37-f253506f850b"
+      properties:
+        cclass: OE_AIPD
+        Parent_ProductID: "0x00000001"
+        VendorID: "0x00000009" # LEGO
+        Child_ProductID: "0x00020002"
+    # LEGO Motor connected to EV3 via Port C Product Definition for Case 3
+    - instance: "86fa4ebe-f05b-495a-934f-815aa337dcb4"
+      properties:
+        cclass: OE_PD
+        ProductID: "0x00020003"
+        ProductName: "LEGO Motor Port C"
+        Description: "LEGO Motor connected to EV3 via Port C"
+        VendorID: "0x00000009" # LEGO
+    - instance: "51f4896c-bad3-4b68-b597-872e3abaf267"
+      properties:
+        cclass: OE_CPD
+        ProductID: "0x00020003"
+        VendorID: "0x00000009" # LEGO
+        Parent_ProductID: "0x00000001"
+    - instance: "58cca9b3-d628-497c-8c20-cfc2ee99d740"
+      properties:
+        cclass: OE_AIPD
+        Parent_ProductID: "0x00000001"
+        VendorID: "0x00000009" # LEGO
+        Child_ProductID: "0x00020003"
