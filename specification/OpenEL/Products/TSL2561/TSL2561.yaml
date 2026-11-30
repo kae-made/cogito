@@ -33,7 +33,6 @@ fos:
         cclass: OE_DIS
         DeviceKindID  : "0x00001000"
 #        Direction: "Observe" 
-        Description: "Measurement of the illuminance."
     - instance: "acc0e44f-b8af-40ab-9615-25f9e6dbf9f9"
       properties:
         cclass: OE_DOIS
@@ -52,23 +51,20 @@ fos:
         DataTypeID: "79333786-b1c2-4c45-9692-2d1a4fe0a883"
     - instance: "29020367-f4a4-451b-8331-a7afa22352a5"
       properties:
-        cclass: OE_CF
-        ConfigurationID: "29020367-f4a4-451b-8331-a7afa22352a5"
+        cclass: OE_CFS
+        ConfigurationItemID: "892e3f6f-6b0e-431a-9b11-13699bf2fae2"
         DeviceItemID: "31c7b556-dd6d-4fff-95ea-2c407662440f"
-        Name: "Set the gain for measurement"
-        Description: "0:x1,1:x16  gain setting"
     - instance: "892e3f6f-6b0e-431a-9b11-13699bf2fae2"
       properties:
         cclass: OE_ITS
         ItemID: "892e3f6f-6b0e-431a-9b11-13699bf2fae2"
-        Name: "GainMode"
+        Name: "GainMode for measurement"
         DefinedVendorID: "0x00010000"
         Description: "0:x1, 1:x16"
     - instance: "4842aa5e-de3e-4fb7-b43f-936ccd774c71"
       properties:
         cclass: OE_CIS
         ItemID: "892e3f6f-6b0e-431a-9b11-13699bf2fae2"
-        ConfigurationID: "29020367-f4a4-451b-8331-a7afa22352a5"
     - instance: "155ff5be-fb51-47f6-8174-9dd6e2dbbf90"
       properties:
         cclass: OE_PS
