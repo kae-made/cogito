@@ -164,7 +164,7 @@ fos:
       properties:
         cclass: OE_DDS
         DDSpecID: "2634bd0c-c475-440a-bccd-5c944355f30a"
-        DefinedVendorID: "0x00020001"
+        DefinedVendorID: "0x00010001"
         SpecificationName: "LEGO Motor Device Driver Specification"
         Description: "Device Driver Specification for LEGO Motor"
     # use drive with power level
